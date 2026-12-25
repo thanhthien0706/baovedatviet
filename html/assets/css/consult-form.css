@@ -1,0 +1,18 @@
+/* Consultation form on the navy panel: gioi-thieu-cong-ty.html and tien-ich-khi-chon-dat-viet.html. */
+.wpcf7-form .form-line { display: flex; flex-wrap: wrap; column-gap: 16px; }
+.wpcf7-form .form-line .form-item { flex: 1 1 220px; width: auto; }
+.wpcf7-form p { margin: 0 0 16px; }
+.wpcf7-form label { display: block; color: #e3e8f0; }
+.wpcf7-form .form-control,
+.wpcf7-form .form-control:focus { display: block; width: 100%; min-height: 44px; font-size: 16px; color: #fff; background-color: #060f1a; border: 1px solid #8b97aa; }
+.wpcf7-form .form-control option { color: #111; background: #fff; }
+.wpcf7-form .form-control:focus-visible,
+.wpcf7-form .wpcf7-submit:focus-visible { outline: 2px solid #f5c518; outline-offset: 2px; }
+.wpcf7-form .form-control[aria-invalid="true"] { border-color: #ff9a9a; }
+.wpcf7-form .dv-field-error { color: #ffb3b3; }
+.wpcf7-form .wpcf7-submit { min-height: 44px; min-width: 120px; font-size: 14px; }
+.wpcf7 form.wpcf7-form .wpcf7-response-output { margin: 0; color: #fff; border: 1px solid #f5c518; }
+
+/* Even rows, full-width select */
+.wpcf7-form .form-line { margin: 0; }
+.wpcf7-form select.form-control { width: 100% !important; max-width: none !important; }

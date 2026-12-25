@@ -1,0 +1,22 @@
+/* Behaviour that the original site implemented with JavaScript. */
+
+/* Scroll to top */
+#scroll-top.is-visible { display: block; opacity: 0.8; visibility: visible; }
+
+/* Carousel */
+.elementor-image-carousel-wrapper.swiper { overflow: hidden; }
+.elementor-image-carousel.swiper-wrapper { display: flex; }
+.elementor-image-carousel .swiper-slide { flex: 0 0 100%; }
+.elementor-swiper-button { cursor: pointer; }
+
+.wpcf7-response-output.is-visible { display: block !important; }
+
+/* Post thumbnails: fill the fixed-ratio box without distortion */
+.elementor-posts.elementor-has-item-ratio .elementor-post__thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Form validation messages */
+.dv-field-error { display: block; margin-top: 4px; font-size: 14px; line-height: 1.4; font-weight: 600; }

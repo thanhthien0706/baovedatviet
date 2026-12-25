@@ -1,0 +1,52 @@
+/* gioi-thieu-cong-ty.html only. Loaded last. */
+
+/* Headings (previously h3) */
+.elementor-7909 h2.elementor-heading-title { text-wrap: balance; }
+
+/* Article + contact card, two columns */
+.elementor-widget-theme-post-content p { text-align: start; text-wrap: pretty; }
+.dv-about { display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; }
+.dv-about-story { max-width: 72ch; }
+.dv-about-story picture img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.dv-about-story a { color: #b80009; text-decoration: underline; text-underline-offset: 3px; }
+.dv-about-story a:hover { color: #820022; text-decoration-thickness: 2px; }
+@media (min-width: 992px) {
+  .dv-about { grid-template-columns: minmax(0, 1fr) 380px; gap: 48px; align-items: start; }
+}
+@media (min-width: 992px) and (min-height: 820px) {
+  .dv-contact { position: sticky; top: 88px; }
+}
+
+.dv-contact { overflow: hidden; background: #fff; border: 1px solid #e3e6ec; border-radius: 12px; box-shadow: 0 12px 32px rgba(6, 15, 26, 0.10); color: #2b3442; line-height: 1.5; }
+.dv-contact-head { display: flex; align-items: center; gap: 16px; padding: 20px 24px; background: #060f1a; }
+.dv-contact-head img { flex: none; width: 56px; height: auto; }
+.dv-contact .dv-contact-head h2 { margin: 0; color: #fff; font-size: 20px; font-weight: 700; line-height: 1.35; }
+.dv-contact .dv-contact-head p { margin: 2px 0 0; color: #f5c518; font-size: 14px; }
+.dv-contact-body { padding: 4px 24px 16px; }
+.dv-office { padding: 16px 0; border-bottom: 1px solid #e3e6ec; }
+.dv-contact .dv-office h3 { margin: 0 0 8px; color: #060f1a; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.dv-contact address { margin: 0; font-style: normal; }
+.dv-contact .dv-contact-row { display: flex; align-items: flex-start; gap: 12px; min-height: 32px; margin: 0; padding: 4px 0; font-size: 15px; overflow-wrap: anywhere; }
+.dv-contact-icon { flex: none; width: 18px; height: 18px; margin-top: 2px; color: #ce000a; }
+.dv-contact a { color: #2b3442; text-decoration: none; }
+.dv-contact a:hover { color: #b80009; text-decoration: underline; text-underline-offset: 3px; }
+.dv-contact a:focus-visible { outline: 2px solid #ce000a; outline-offset: 2px; }
+.dv-contact .dv-contact-phone { min-height: 44px; align-items: center; color: #b80009; font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.dv-contact-phone .dv-contact-icon { margin-top: 0; }
+.dv-contact .dv-contact-map { display: flex; align-items: center; justify-content: center; min-height: 44px; margin-top: 12px; border: 1px solid #c3c9d4; border-radius: 8px; color: #060f1a; font-size: 15px; font-weight: 600; }
+.dv-contact .dv-contact-map:hover { border-color: #b80009; color: #b80009; text-decoration: none; }
+.dv-contact .dv-contact-web { margin-top: 12px; min-height: 44px; align-items: center; }
+
+/* Breadcrumb wraps instead of clipping */
+.page-header .site-breadcrumbs, .page-header .site-breadcrumbs ol { white-space: normal; overflow: visible; max-width: 100%; height: auto; }
+
+/* Header photo: keep the team in frame */
+.page-header.background-image-page-header { background-position: 50% 15% !important; }
+
+/* Story text */
+.elementor-widget-theme-post-content .dv-about-story p { font-size: 17px; line-height: 1.7; }
+
+/* Related posts keep off the screen edge */
+@media (max-width: 767px) {
+  .elementor-7909 .elementor-element.elementor-element-92cfc9c { padding-inline: 16px; }
+}

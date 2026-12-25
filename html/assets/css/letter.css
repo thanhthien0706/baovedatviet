@@ -1,0 +1,59 @@
+/* Thư ngỏ. The theme sets the root to 10px, so 1.7rem is 17px. */
+.dv-letter {
+  --l-ink: #142033;
+  --l-navy: #08111f;
+  --l-red: #ce000a;
+  --l-red-dark: #a30008;
+  --l-gold: #f5c518;
+  --l-line: #e3e7ee;
+  display: grid;
+  grid-template-areas: "text" "contact";
+  gap: 48px;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 40px 20px 56px;
+  color: var(--l-ink);
+  font-family: "Open Sans", system-ui, sans-serif;
+  font-size: 1.7rem;
+  line-height: 1.75;
+  overflow-wrap: break-word;
+}
+.dv-letter * { box-sizing: border-box; }
+.dv-letter h1, .dv-letter h2, .dv-letter p, .dv-letter ul, .dv-letter dl, .dv-letter dd, .dv-letter address { margin: 0; padding: 0; }
+.dv-letter a { color: var(--l-red); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.dv-letter a:hover { color: var(--l-red-dark); text-decoration-thickness: 2px; }
+.dv-letter a:focus-visible { outline: 2px solid var(--l-red); outline-offset: 3px; }
+.dv-letter ::selection { background: var(--l-gold); color: var(--l-navy); }
+
+.dv-letter-text { grid-area: text; max-width: 68ch; min-width: 0; }
+.dv-letter h1 { margin-bottom: 28px; color: var(--l-navy); font-size: clamp(3rem, 2.2rem + 2.2vw, 4.4rem); font-weight: 800; line-height: 1.2; text-wrap: balance; }
+.dv-letter-text p { margin-bottom: 1.1em; text-wrap: pretty; }
+.dv-letter-text ul { margin: 0 0 1.1em; padding-left: 1.3em; list-style: square; }
+.dv-letter-text li { margin: 0 0 0.6em; padding-left: 0.2em; }
+.dv-letter-text li::marker { color: var(--l-red); }
+.dv-letter-text .dv-letter-sign { margin: 32px 0 0; }
+
+.dv-letter-contact { grid-area: contact; min-width: 0; padding-top: 40px; border-top: 1px solid var(--l-line); font-size: 1.5rem; line-height: 1.7; }
+.dv-letter-contact img { display: block; width: 144px; height: 144px; margin-bottom: 20px; }
+.dv-letter-contact h2 { margin-bottom: 20px; color: var(--l-navy); font-size: 1.8rem; font-weight: 800; line-height: 1.45; text-wrap: balance; }
+.dv-letter-contact address { font-style: normal; }
+.dv-letter-contact address p { margin-bottom: 14px; }
+.dv-letter-contact dl { margin-top: 24px; }
+.dv-letter-contact dt { font-weight: 700; }
+.dv-letter-contact dd { margin-bottom: 12px; font-variant-numeric: tabular-nums; }
+.dv-letter-contact dd a { display: inline-block; min-height: 32px; padding: 3px 0; }
+
+/* From 768px the site header (34px + 78px) overlays the page, so reserve its height. */
+@media (min-width: 768px) {
+  .dv-letter { padding-top: 152px; }
+}
+
+@media (min-width: 900px) {
+  .dv-letter { grid-template-areas: "contact text"; grid-template-columns: 280px minmax(0, 1fr); gap: 72px; padding-top: 168px; padding-bottom: 80px; }
+  .dv-letter-contact { align-self: start; padding: 0 40px 0 0; border-top: 0; border-right: 1px solid var(--l-line); }
+}
+
+@media print {
+  .dv-mast, .dv-drawer, .dv-footer, #scroll-top { display: none; }
+  .dv-letter { padding: 0; }
+}

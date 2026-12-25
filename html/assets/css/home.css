@@ -1,0 +1,101 @@
+/* Home page typography: one family (Open Sans), five roles. */
+body.page-id-7759 {
+  --type-ink: #142033;
+  --type-body: #3d4758;
+  --type-action: #ce000a;
+  /* The theme sets the root to 10px, so 1.6rem is 16px. */
+  --type-display: clamp(2.6rem, 2rem + 0.8vw, 3rem);
+  --type-title: clamp(2.4rem, 1.8rem + 0.9vw, 3.2rem);
+  --type-subtitle: 2rem;
+  --type-lead: 1.8rem;
+  --type-text: 1.6rem;
+  --type-measure: 68ch;
+}
+
+/* Display: the intro statement */
+body.page-id-7759 .elementor-element.title-home-1 h1.elementor-heading-title {
+  color: var(--type-ink);
+  font-size: var(--type-display);
+  font-weight: 800;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+/* Break between the two phrases, never inside one. */
+body.page-id-7759 .title-home-1 h1 span { display: inline-block; }
+
+/* Give the statement enough room to set "Dịch vụ bảo vệ" on one line. */
+@media (min-width: 768px) {
+  body.page-id-7759 .intro-content .elementor-column.left-block-1 { width: 37%; }
+  body.page-id-7759 .intro-content .elementor-column.right-block-1 { width: 63%; }
+  body.page-id-7759 .left-block-1 > .elementor-widget-wrap { padding-inline: 16px 24px; }
+}
+
+/* Section titles */
+body.page-id-7759 .elementor-element:is(.elementor-element-a51b223, .elementor-element-85091ed) h2.elementor-heading-title,
+body.page-id-7759 .elementor-element.elementor-element-fe8a79e h2.elementor-heading-title {
+  color: var(--type-ink);
+  font-size: var(--type-title);
+  font-weight: 800;
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
+/* Column titles */
+body.page-id-7759 .elementor-element.section-about h3.elementor-heading-title {
+  color: var(--type-ink);
+  font-size: var(--type-subtitle);
+  font-weight: 700;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+
+/* Body copy: ragged right, because justification opens gaps between Vietnamese syllables. */
+body.page-id-7759 .elementor-element:is(.elementor-element-7a84941, .section-about, .elementor-element-a51b223, .elementor-element-85091ed, .elementor-element-a98ae9b) .elementor-widget-text-editor,
+body.page-id-7759 .elementor-element:is(.section-about, .elementor-element-a51b223, .elementor-element-85091ed, .elementor-element-a98ae9b) .elementor-widget-text-editor :is(p, li) {
+  color: var(--type-body);
+  font-size: var(--type-text);
+  line-height: 1.7;
+  text-align: left;
+  text-wrap: pretty;
+}
+body.page-id-7759 .elementor-element.elementor-element-7a84941 .right-block-1 .elementor-widget-text-editor {
+  font-size: var(--type-lead);
+}
+body.page-id-7759 .elementor-element:is(.elementor-element-a51b223, .elementor-element-85091ed) .elementor-widget-text-editor p {
+  max-width: var(--type-measure);
+}
+
+/* "Xem chi tiết" actions */
+body.page-id-7759 .elementor-element:is(.section-about, .elementor-element-a51b223, .elementor-element-85091ed) div.elementor-heading-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+/* Long article: title and text share one centred reading column. */
+body.page-id-7759 .elementor-element.elementor-element-fe8a79e .elementor-widget-heading,
+body.page-id-7759 .elementor-element.elementor-element-a98ae9b .elementor-element.elementor-widget-text-editor {
+  /* Sized in rem so the title and the text get the same width. */
+  width: 100%;
+  max-width: 72rem;
+  margin-inline: auto;
+}
+body.page-id-7759 .elementor-element-a98ae9b .elementor-widget-text-editor :is(p, ul) { margin: 0 0 1em; }
+body.page-id-7759 .elementor-element-a98ae9b .elementor-widget-text-editor ul { padding-left: 1.25em; }
+body.page-id-7759 .elementor-element-a98ae9b .elementor-widget-text-editor li { margin: 0 0 0.5em; padding-left: 0.25em; }
+body.page-id-7759 .elementor-element-a98ae9b .elementor-widget-text-editor li::marker { color: var(--type-action); }
+body.page-id-7759 .elementor-element-a98ae9b .elementor-widget-text-editor h3 {
+  margin: 2em 0 0.6em;
+  color: var(--type-ink);
+  font-family: "Open Sans", system-ui, sans-serif;
+  font-size: var(--type-subtitle);
+  font-weight: 700;
+  line-height: 1.45;
+  text-wrap: balance;
+}
+body.page-id-7759 .elementor-element-a98ae9b .elementor-widget-text-editor a {
+  color: var(--type-action);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+body.page-id-7759 ::selection { background: #f5c518; color: #08111f; }

@@ -1,0 +1,28 @@
+/* tien-ich-khi-chon-dat-viet.html only. Loaded last. */
+
+/* Section titles (previously h3): keep their look */
+.elementor-7909 h2.elementor-heading-title { font-size: 22px; font-weight: 600; line-height: 1.4; text-wrap: balance; }
+.elementor-7909 .elementor-element-689d12c h2.elementor-heading-title { line-height: 1.2; }
+
+/* Text is not justified */
+.elementor-7909 .intro-post .elementor-widget-text-editor .elementor-widget-container { text-align: start; text-wrap: pretty; }
+
+/* Article: a readable column, same width as its photos */
+.elementor-widget-theme-post-content .elementor-widget-container { max-width: 790px; margin-inline: auto; }
+.elementor-widget-theme-post-content p { font-size: 17px; line-height: 1.7; text-align: start; text-wrap: pretty; }
+.elementor-widget-theme-post-content .dv-photo { display: block; width: 100%; height: auto; border-radius: 8px; }
+.elementor-widget-theme-post-content p a { color: #b80009; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+
+/* Service select as wide as the other fields */
+.wpcf7 .form-item > p { flex: 1; min-width: 0; }
+
+/* Breadcrumb wraps instead of clipping */
+.page-header .site-breadcrumbs, .page-header .site-breadcrumbs ol { white-space: normal; overflow: visible; max-width: 100%; height: auto; }
+
+/* Related posts keep off the screen edge */
+@media (max-width: 767px) {
+  .elementor-7909 .elementor-element.elementor-element-92cfc9c { padding-inline: 16px; }
+}
+
+/* Header photo: keep the team in frame */
+.page-header.background-image-page-header { background-position: 50% 15% !important; }
